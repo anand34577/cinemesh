@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineMesh</string>
+    <string name="channel_sharing">Sharing with friends</string>
+    <string name="channel_sharing_desc">Shown while your phone is serving films to friends nearby.</string>
+    <string name="channel_invites">Watch party invites</string>
+</resources>
