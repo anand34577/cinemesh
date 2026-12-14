@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose paints every surface; the window only needs the app's dark ground so launch never flashes white. -->
+    <style name="Theme.CineMesh" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cm_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Android 12+ splash: the brand mark on the app's dark ground, then straight into the app. -->
+    <style name="Theme.CineMesh.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/cm_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.CineMesh</item>
+    </style>
+</resources>

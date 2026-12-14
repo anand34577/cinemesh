@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CineMesh mark: a play glyph held by three linked phones (the mesh). Safe zone is the 66dp circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- links between the three phones -->
+    <path
+        android:pathData="M31,36 L79,34 M79,34 L55,83 M55,83 L31,36"
+        android:strokeWidth="2.4"
+        android:strokeColor="#73FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- play glyph with rounded corners -->
+    <path
+        android:pathData="M46,41.5 Q46,38 49,39.7 L69.5,51.7 Q72.4,53.4 69.5,55.1 L49,67.1 Q46,68.8 46,65.3 Z"
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round" />
+    <!-- the phones -->
+    <path android:pathData="M31,36m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M79,34m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M55,83m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" android:fillColor="#FFFFFFFF" />
+</vector>
